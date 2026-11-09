@@ -1,7 +1,7 @@
 # Week 01 Reflection
 
 1. Include a link to one of your Pull Requests (PRs) at GitHub. (It should be merged and closed at this point.)
-GitHub Pull Request Link: https://github.com/xandrineshu/cse341-books/pull/2
+GitHub Pull Request Link: https://github.com/xandrineshu/cse341-books/pull/6
 
 
 2. Include a link to one of your Issues at GitHub. (It should be closed at this point.)
