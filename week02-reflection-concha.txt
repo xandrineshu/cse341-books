@@ -3,7 +3,7 @@
 ## Links
 
 1. Provide your walk-through video link. This video must demonstrate your API working at Render and follow the script in the assignment.
-Video link: https://youtu.be/NBVKoGN56uw
+Video link: https://youtu.be/8vc4j7Iq27U
 
 
 2. Provide a link to your deployed Render api-docs URL:
